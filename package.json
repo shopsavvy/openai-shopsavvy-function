@@ -1,0 +1,20 @@
+{
+  "name": "openai-shopsavvy-function",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OpenAI function calling schemas and examples for ShopSavvy",
+  "scripts": {
+    "example:ts": "npx tsx examples/example_typescript.ts",
+    "example:py": "python examples/example_python.py",
+    "test": "bash test.sh"
+  },
+  "dependencies": {
+    "@shopsavvy/sdk": "latest",
+    "openai": "^4.67.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "get_offers",
+  "description": "Get current offers from retailers for a product. Returns prices sorted by price from lowest to highest. Accepts barcode, ASIN, URL, model number, or ShopSavvy product ID.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "identifier": {
+        "type": "string",
+        "description": "Product identifier (barcode, ASIN, URL, model number, or ShopSavvy ID)"
+      },
+      "retailer": {
+        "type": "string",
+        "description": "Filter to a specific retailer (optional)"
+      }
+    },
+    "required": ["identifier"]
+  }
+}

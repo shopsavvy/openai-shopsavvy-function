@@ -1,0 +1,19 @@
+{
+  "name": "search_products",
+  "description": "Search for products by keyword. Returns product details including title, brand, category, and identifiers like barcode and ASIN.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "description": "Search query (product name, keyword, or description)"
+      },
+      "limit": {
+        "type": "integer",
+        "description": "Maximum number of results to return",
+        "default": 10
+      }
+    },
+    "required": ["query"]
+  }
+}

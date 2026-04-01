@@ -1,0 +1,26 @@
+{
+  "name": "get_deals",
+  "description": "Browse current shopping deals with expert grades, pricing, and community votes. Deals are scored and graded by shopping experts.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "sort": {
+        "type": "string",
+        "enum": ["hot", "new", "top-hour", "top-day", "top-week"],
+        "description": "Sort order for deals"
+      },
+      "limit": {
+        "type": "integer",
+        "description": "Maximum number of deals to return"
+      },
+      "category": {
+        "type": "string",
+        "description": "Filter to a specific product category"
+      },
+      "retailer": {
+        "type": "string",
+        "description": "Filter to a specific retailer"
+      }
+    }
+  }
+}

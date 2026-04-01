@@ -1,0 +1,26 @@
+{
+  "name": "get_price_history",
+  "description": "Get historical price data for a product over a date range. Helps determine if the current price is a good deal by showing past prices across retailers.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "identifier": {
+        "type": "string",
+        "description": "Product identifier (barcode, ASIN, URL, model number, or ShopSavvy ID)"
+      },
+      "start_date": {
+        "type": "string",
+        "description": "Start date in YYYY-MM-DD format"
+      },
+      "end_date": {
+        "type": "string",
+        "description": "End date in YYYY-MM-DD format"
+      },
+      "retailer": {
+        "type": "string",
+        "description": "Filter to a specific retailer (optional)"
+      }
+    },
+    "required": ["identifier", "start_date", "end_date"]
+  }
+}
